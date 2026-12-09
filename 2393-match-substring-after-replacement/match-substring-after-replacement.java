@@ -17,6 +17,9 @@ class Solution {
                 if (source == target || (map.containsKey(source) && map.get(source).contains(target))) {
                     count++;
                 }
+                else{
+                    break;
+                }
                 k++;
             }
             if (count == m)
